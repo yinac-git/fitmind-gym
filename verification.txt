@@ -1,0 +1,52 @@
+FITMIND Gym 最终源码自动化验证
+检查时间（Asia/Shanghai）：2026-12-04T17:53:45+08:00
+范围：语法、核心规则与模拟DOM/模拟模型；不等同真实浏览器或真实模型验证。
+
+$ node --version
+v24.18.0
+
+exit_code=0
+
+$ node --check app.js
+
+exit_code=0
+
+$ node --check core.js
+
+exit_code=0
+
+$ node --check data.js
+
+exit_code=0
+
+$ node --test core.test.cjs
+✔ 档案校验与静息估算 (0.8458ms)
+✔ 估算口径：基线 + 活动，余额为摄入减总消耗 (0.7721ms)
+✔ 总消耗直录：不重复叠加活动热量 (0.1508ms)
+✔ 无总消耗数据时不伪造赤字，允许手动基线 (0.226ms)
+✔ 训练量不等于热量，时间类动作排除kg·次 (0.1757ms)
+✔ AI草案严格核对动作、重复、组数和次数 (0.3736ms)
+✔ AI饮食必须包含有限数值，不能自动放行极端值 (0.1712ms)
+✔ 饮食未记完整时，洞察不把账面差值当全天结果 (0.2019ms)
+✔ 备份保留每日档案快照并拒绝污染键和错误日期 (1.3486ms)
+✔ 全部动作与模板引用一致，库中30个动作 (0.2932ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 80.8639
+
+exit_code=0
+
+$ node ui.test.cjs
+PASS · 实际UI处理器：档案、食物、活动、总消耗不重复计数、AI草案采用、模拟模型上下文、密钥不落盘、错误输出阻断、示例退出恢复。
+
+exit_code=0
+index.html SHA256 4e66f8d67abcf2e47908ea437c7c152e1bf8b922d7b3649d77ab23ebf3369c5a
+style.css SHA256 fbde2e78300cc3381f7d668c00204d58feb93e941b97ca0f8c2158b97826ea5a
+data.js SHA256 25565853bd1c3f31eec9dd256641a2c2902a132f56fa7d2584198e190afafe01
+core.js SHA256 0af6789e351ac975ae0c53986c26ede53c19fed2b81d4f7b5bfc4f942152d791
+app.js SHA256 e09131e030d8b90c20bcec0c7fd736ebfed25fcff07395709f329a0657ab4125
